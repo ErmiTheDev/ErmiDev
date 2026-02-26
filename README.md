@@ -25,4 +25,4 @@ Focused on delivering professional business websites with clean design and fast 
 ## Contact Me
 
 📧 Email: contact.ermidev@gmail.com  
-📲 Telegram: https://t.me/ermidev
+📲 Telegram: https://t.me/ermi_dev
